@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "French Reading Coach: A Read-Aloud Pronunciation Practice Application for French Learners"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Okoroji
+    given-names: Jamike Ugochukwu
+    orcid: "https://orcid.org/0009-0006-0682-0466"
+    affiliation: "Department of Modern Languages and Classics, J. Frank Barefield Jr. College of Arts and Sciences, The University of Alabama"
+version: 1.0.0
+date-released: "2026-12-29"
+license: GPL-3.0-only
+repository-code: "https://github.com/ugozone/french-reading-coach"
+abstract: >-
+  French Reading Coach is an open-source Streamlit application for French
+  pronunciation practice. Learners read a French text aloud and receive an
+  automatic transcription (OpenAI Whisper), a similarity score, word-by-word
+  feedback, IPA transcriptions and liaison explanations (phonemizer with
+  eSpeak NG), and Praat-based acoustic measures (Parselmouth). It includes
+  graded teacher texts from CEFR levels A1 to C2, guided reading, a FRE 101
+  Weekly Speaking Lab, a grammar game, progress tracking, a teacher dashboard
+  and an optional, off-by-default research mode.
+keywords:
+  - French
+  - pronunciation
+  - language teaching
+  - speech recognition
+  - IPA
+  - CALL
